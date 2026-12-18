@@ -15,6 +15,11 @@ $allumette;
 
 $allumette = 21;
 
+
+
+
+
+
 $html = <<<HTML
 <!DOCTYPE html>
 <html lang="fr">
@@ -25,14 +30,21 @@ $html = <<<HTML
 </head>
 <body>
     <h1>Le jeux des allumettes</h1> 
-    <h2>Les règles du jeu</h2>
+    <h2>Les règles du jeu :</h2>
     <p>La partie commence avec 21 allumettes, et c'est vous qui commencez. <br> 
         À votre tour, vous retirez 1, 2 ou 3 allumettes, jamais plus qu'il n'en reste <br>
         Ensuite, PHP joue : il retire lui aussi 1 à 3 allumettes, au hasard. Celui qui prend la <br>
         dernière allumette a perdu.
     </p>
     <br>
-    <h4>nombre d'allumette restantes : $allumette</h4>
+    <h4>Nombre d'allumettes restantes : $allumette</h4>
+
+    <form action="form.php" method="POST">
+        <label for="takematch">Prendre des allumettes (1, 2 ou 3)</label>
+        <input id="takematch" type="select">
+
+        <input id="submid" name="submit" type="submit">
+    </form>
 </body>
 </html>
 HTML;
