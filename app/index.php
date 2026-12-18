@@ -15,8 +15,14 @@ $allumette;
 
 $allumette = 21;
 
+//partie qui fonctionne pas :
 
+function remove1match (int $allumette){
+    $allumette - 1 === $allumette
+}
 
+//fin de la partie qui ne fonctionne pas
+// Je vais pleurer
 
 
 
